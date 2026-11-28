@@ -11,7 +11,7 @@ Don't forget to:
 
 ## Table of Contents
 
-Total deals: 263
+Total deals: 264
 
 - [🔥 Featured Deals](#-featured-deals)
 - [📝 Domain Registration](#-domain-registration)
@@ -46,6 +46,7 @@ The best domain deals of Black Friday 2026:
 |.org | $14.48 | $6.48 | [NameCheap.com](https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/) | Nov 20 - Dec 4, 2026 11:59 PM EST | THEGAMESTLD26 (max 5) |
 |.io | $64.69 | $21.00 | [Atom.com](https://www.atom.com/black-friday-sale) | End date not announced | No Code Required (first year, new registrations only) |
 | NameBio Collector and Domainer tiers | - | 50% off | [NameBio.com](https://namebio.com/memberships) | Through Nov 30, 2026 23:59 PST | CYBER50 (new subscriptions only; yearly plans or first 3 months of monthly) |
+|.co | $38.96 | $2.10 | [Atom.com](https://www.atom.com/black-friday-sale) | End date not announced | No Code Required (first year, new registrations only) |
 
 [⬆️ Go to Top](#table-of-contents)
 
@@ -81,6 +82,7 @@ The best domain deals of Black Friday 2026:
 |.ai | $209.98 | $149.99 | [GoDaddy.com](https://www.godaddy.com/domains/discount-domain-club) | Ongoing | DDC Domain Pro members only, first year only |
 |.ai | $199.98 | $179.99 | [Name.com](https://www.name.com/promo/cyber-monday) | Nov 25, 2026 12:00 PM - Nov 30, 2026 11:59 PM MT | No Code Required (2-year minimum) |
 |.ai | $89.98 | $77.98 | [NameCheap.com](https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/) | Nov 20 - Dec 4, 2026 11:59 PM EST | THEGAMESTLD26 (max 5, 2-year minimum) |
+|.co | $38.96 | $2.10 | [Atom.com](https://www.atom.com/black-friday-sale) | End date not announced | No Code Required (first year, new registrations only) |
 |.co | $15.50 | $2.60 | [Dynadot.com](https://www.dynadot.com/black-friday-sale) | Nov 27, 2026 00:00 - Dec 5, 2026 16:00 UTC | No Code Required |
 |.co | $20.99 | $7.99 | [Gname.com](https://www.gname.com/us/price/co.html) | Nov 27 - Dec 5, 2026 UTC | first year only |
 |.co | $17.99 | $4.99 | [GoDaddy.com](https://www.godaddy.com/domains/discount-domain-club) | Ongoing | DDC Domain Pro members only, first year only |
